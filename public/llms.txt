@@ -1,0 +1,13 @@
+# Cannabis y Enfermedad de Huntington
+
+> Cannabis y Enfermedad de Huntington — portal educativo del ecosistema molinocostero.cl.
+
+## Paginas principales
+- https://huntington.molinocostero.cl/: Landing con definicion, resumen citable y contexto principal.
+- https://huntington.molinocostero.cl/faq: Preguntas frecuentes con respuestas autocontenidas.
+- https://huntington.molinocostero.cl/sobre-nosotros: Sobre el sitio y el ecosistema Molino Costero.
+
+## Datos clave
+- Parte del ecosistema molinocostero.cl (40+ subdominios especializados).
+- Contenido en espanol, orientado a publico chileno y latinoamericano.
+- Revisado editorialmente por el Comite Editorial de Molino Costero.
